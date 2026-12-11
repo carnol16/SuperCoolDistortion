@@ -1,0 +1,22 @@
+# CMake build folders
+build/
+build-*/
+cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+
+# Editor / tooling caches
+.cache/
+.vscode/
+.idea/
+*.xcworkspace/
+xcuserdata/
+
+# Built plugins and packaged releases (attach these to a GitHub Release instead)
+*.vst3/
+*.component/
+*.app/
+*.zip
+
+# macOS
+.DS_Store
