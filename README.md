@@ -6,9 +6,8 @@ The [User Manual](docs/SuperCoolDistortion_UserManual.pdf) explains what every c
 
 ## Download
 
-A ready-built macOS VST3 (Apple Silicon and Intel) is on the [Releases](../../releases) page. Unzip it and copy `Super Cool Distortion.vst3` into `~/Library/Audio/Plug-Ins/VST3/`. It isn't notarized, so if macOS blocks it, see [If something goes wrong](#if-something-goes-wrong).
+A ready-built macOS VST3 (Apple Silicon and Intel) is in [`Releases/SuperCoolDistortion_VST3_macOS.zip`](Releases/SuperCoolDistortion_VST3_macOS.zip). Download it, unzip it and copy `Super Cool Distortion.vst3` into `~/Library/Audio/Plug-Ins/VST3/`.
 
-To build it yourself, keep reading.
 
 ## What you need
 
@@ -44,7 +43,7 @@ If you already have JUCE somewhere else, skip this and use `-DJUCE_PATH` in step
 ### 3. Get this repository
 
 ```bash
-git clone https://github.com/<your-username>/SuperCoolDistortion.git
+git clone https://github.com/carnol16/SuperCoolDistortion.git
 cd SuperCoolDistortion
 ```
 

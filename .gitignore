@@ -12,11 +12,12 @@ compile_commands.json
 *.xcworkspace/
 xcuserdata/
 
-# Built plugins and packaged releases (attach these to a GitHub Release instead)
+# Built plugins (the packaged release zip lives in Releases/)
 *.vst3/
 *.component/
 *.app/
 *.zip
+!Releases/*.zip
 
 # macOS
 .DS_Store
